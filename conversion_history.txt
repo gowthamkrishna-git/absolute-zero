@@ -1,0 +1,13 @@
+[11-07-2026 11:01 AM] 0.00°C = 32.00°F | Category: Freezing point of water
+[11-07-2026 11:02 AM] 100.00°C = 212.00°F | Category: Boiling point of water
+[11-07-2026 11:02 AM] 37.00°C = 98.60°F | Category: Normal human body temperature
+[11-07-2026 11:03 AM] -40.00°C = -40.00°F | Category: Special point where Celsius and Fahrenheit are equal
+[11-07-2026 11:03 AM] -273.15°C = -459.67°F | Category: Absolute zero - lowest theoretical temperature
+[11-07-2026 11:03 AM] 32.00°F = 0.00°C | Category: Freezing point of water
+[11-07-2026 11:04 AM] 90.00°C = 194.00°F | Category: Extremely hot temperature
+[11-07-2026 11:04 AM] 212.00°F = 100.00°C | Category: Boiling point of water
+[11-07-2026 11:04 AM] 98.60°F = 37.00°C | Category: Normal human body temperature
+[11-07-2026 11:04 AM] 77.00°C = 170.60°F | Category: Hot temperature
+[11-07-2026 11:05 AM] 500.00°C = 932.00°F | Category: Extremely hot temperature
+[11-07-2026 11:05 AM] -500.00°C = -868.00°F | Category: Physically impossible temperature below absolute zero
+[11-07-2026 11:06 AM] 25.00°C = 77.00°F | Category: Moderate room temperature
